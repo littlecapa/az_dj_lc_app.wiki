@@ -1,5 +1,7 @@
 0. Env-Datei kopieren und anpassen, allowed host anpassen
+
 1. login (./azure_iaac/az_login.zsh)
 2. build env ( ./azure_iaac/setup_deploy_cac_prod_azure.zsh)
 3. git pull origin main --rebase
-4. rename yaml workflow file in .gitflow
+4. rename yaml workflow file in .gitflow (check all paramters)
+5. save secrets in github
