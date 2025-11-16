@@ -5,3 +5,4 @@
 3. git pull origin main --rebase
 4. rename yaml workflow file in .gitflow (check all paramters)
 5. save secrets in github
+6. set firewall rule in azure for db server
