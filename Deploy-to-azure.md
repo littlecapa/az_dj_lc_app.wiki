@@ -6,3 +6,4 @@
 4. rename yaml workflow file in .gitflow (check all paramters)
 5. save secrets in github
 6. set firewall rule in azure for db server
+7. use script to test db connection
