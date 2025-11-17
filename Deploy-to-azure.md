@@ -7,3 +7,4 @@
 5. save secrets in github
 6. set firewall rule in azure for db server
 7. use script to test db connection
+8. Run Create_a.. and store value in GIT under AZURE_CREDENTIALS
